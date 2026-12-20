@@ -1,0 +1,19 @@
+！！！本补丁包含亡者兼容配置、KubeJS 配方修正和 4 个配套 mod（Veil、Vanillin、超长快捷栏、析图师），不包含航空学、Sable 等移植版本体，需自行从 GitHub 构建。
+
+详细编译步骤、产物清单和给 Agent 的任务说明见同目录《从源码编译.md》。
+
+    Sable移植版：https://github.com/SHZSZHS/sable-DC
+    机械动力：航空学移植版：https://github.com/SHZSZHS/Simulated-Project-DC （含 simulated、aeronautics、offroad 三个模块，会构建出 3 个 jar）
+    机械动力：推进工程移植版：https://github.com/SHZSZHS/create-propulsion-simulated-DC
+    航空学：传动与连结移植版：https://github.com/SHZSZHS/aeronautics-utility-objects-DC
+
+4 个仓库一共会构建出 6 个模组主 jar。
+
+1. 按《从源码编译.md》构建，将得到的 6 个主 .jar 文件放进版本目录的 mods 文件夹；不要放 *-sources.jar。
+2. 复制本补丁中 config、kubejs、mods 3 个文件夹到版本文件夹（合并/覆盖）。补丁压缩包本身不是 mod，不要直接放进 mods。
+3. 安装前先备份存档和 mods 文件夹。
+
+！！！使用过程中遇到各种问题不应在原模组、亡者频道提交，可私信@花生之鸠子生花，也可提交Issue
+
+移植版仅在《亡者世界》v5.11.22进行部分测试，其他模组包还没经过测试。
+游戏随时可能崩溃或损坏存档，所以请谨慎使用并备份你的世界。

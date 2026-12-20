@@ -1359,7 +1359,7 @@ element {
 
 element {
   interactable = true
-  source = [航空学兼容版v0.3@生花之神之花生](https://space.bilibili.com/437255605)
+  source = [航空学兼容版v0.4@生花之神之花生](https://space.bilibili.com/437255605)
   source_mode = direct
   shadow = true
   scale = 1.0
